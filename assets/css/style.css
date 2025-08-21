@@ -1,0 +1,68 @@
+/* Animações personalizadas */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        
+        .pulse:hover {
+            animation: pulse 1s infinite;
+        }
+        
+        /* Cores de fundo por tipo de Pokémon */
+        .bg-grass { background: linear-gradient(135deg, #9bcc50 0%, #4CAF50 100%); }
+        .bg-fire { background: linear-gradient(135deg, #fd7d24 0%, #FF5722 100%); }
+        .bg-water { background: linear-gradient(135deg, #4592c4 0%, #2196F3 100%); }
+        .bg-bug { background: linear-gradient(135deg, #729f3f 0%, #8BC34A 100%); }
+        .bg-normal { background: linear-gradient(135deg, #a4acaf 0%, #9E9E9E 100%); }
+        .bg-poison { background: linear-gradient(135deg, #b97fc9 0%, #9C27B0 100%); }
+        .bg-electric { background: linear-gradient(135deg, #eed535 0%, #FFEB3B 100%); }
+        .bg-ground { background: linear-gradient(135deg, #ab9842 0%, #795548 100%); }
+        .bg-fairy { background: linear-gradient(135deg, #fdb9e9 0%, #E91E63 100%); }
+        .bg-fighting { background: linear-gradient(135deg, #d56723 0%, #F44336 100%); }
+        .bg-psychic { background: linear-gradient(135deg, #f366b9 0%, #E91E63 100%); }
+        .bg-rock { background: linear-gradient(135deg, #a38c21 0%, #607D8B 100%); }
+        .bg-ghost { background: linear-gradient(135deg, #7b62a3 0%, #673AB7 100%); }
+        .bg-ice { background: linear-gradient(135deg, #51c4e7 0%, #00BCD4 100%); }
+        .bg-dragon { background: linear-gradient(135deg, #53a4cf 0%, #3F51B5 100%); }
+        .bg-dark { background: linear-gradient(135deg, #707070 0%, #212121 100%); }
+        .bg-steel { background: linear-gradient(135deg, #9eb7b8 0%, #607D8B 100%); }
+        .bg-flying { background: linear-gradient(135deg, #3dc7ef 0%, #03A9F4 100%); }
+        
+        /* Transição suave para o modal */
+        .modal {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        
+        /* Scroll personalizado */
+        .custom-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+        
+        /* Efeito de vidro para o modal */
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
